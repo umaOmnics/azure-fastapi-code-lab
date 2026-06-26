@@ -9,7 +9,8 @@ app = FastAPI(
 @app.get("/")
 def home() -> dict[str, str]:
     return {
-        "message": "FastAPI application is running on Azure - w/o docker and actions but manual deployment process"
+#         "message": "FastAPI application is running on Azure - w/o docker and actions but manual deployment process"
+          "message": "FastAPI deployed automatically using GitHub Actions"
     }
 
 
